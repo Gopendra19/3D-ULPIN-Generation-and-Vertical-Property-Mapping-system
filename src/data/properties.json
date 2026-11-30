@@ -1,0 +1,204 @@
+[
+  {
+    "id": "P001",
+    "propertyId": "PROP-0001",
+    "ulpin": "DEMO-JPR-0001",
+    "buildingNumber": "42",
+    "address": "Plot 42, Sector 7, Jaipur, Rajasthan",
+    "lat": 26.9124,
+    "lng": 75.7873,
+    "ownerName": "Aapka Naam",
+    "propertyType": "Residential — Independent House",
+    "plotAreaSqFt": 2700,
+    "plotLengthFt": 52,
+    "plotWidthFt": 52,
+    "builtUpAreaSqFt": 7600,
+    "numberOfFloors": 4,
+    "constructionYear": 2019,
+    "registrationStatus": "Registered",
+    "landStatus": "Clear Title — Demo Record",
+    "verificationStatus": "Verified",
+    "floors": [
+      {
+        "id": "GROUND_FLOOR",
+        "label": "Ground Floor",
+        "areaSqFt": 1900,
+        "usage": "Living + Parking",
+        "lengthFt": 43,
+        "widthFt": 44,
+        "rooms": [
+          {
+            "id": "gf-living",
+            "name": "Living Room",
+            "areaSqFt": 420
+          },
+          {
+            "id": "gf-dining",
+            "name": "Dining Area",
+            "areaSqFt": 220
+          },
+          {
+            "id": "gf-kitchen",
+            "name": "Kitchen",
+            "areaSqFt": 200
+          },
+          {
+            "id": "gf-bed",
+            "name": "Guest Bedroom",
+            "areaSqFt": 240
+          },
+          {
+            "id": "gf-bath",
+            "name": "Bathroom",
+            "areaSqFt": 80
+          },
+          {
+            "id": "gf-pooja",
+            "name": "Pooja Room",
+            "areaSqFt": 70
+          },
+          {
+            "id": "gf-store",
+            "name": "Store Room",
+            "areaSqFt": 90
+          },
+          {
+            "id": "gf-porch",
+            "name": "Porch",
+            "areaSqFt": 280
+          }
+        ]
+      },
+      {
+        "id": "FIRST_FLOOR",
+        "label": "First Floor",
+        "areaSqFt": 1900,
+        "usage": "Residential",
+        "lengthFt": 43,
+        "widthFt": 44,
+        "rooms": [
+          {
+            "id": "ff-master",
+            "name": "Master Bedroom",
+            "areaSqFt": 380
+          },
+          {
+            "id": "ff-bed2",
+            "name": "Bedroom 2",
+            "areaSqFt": 260
+          },
+          {
+            "id": "ff-bed3",
+            "name": "Bedroom 3",
+            "areaSqFt": 240
+          },
+          {
+            "id": "ff-bath1",
+            "name": "Bathroom 1",
+            "areaSqFt": 90
+          },
+          {
+            "id": "ff-bath2",
+            "name": "Bathroom 2",
+            "areaSqFt": 80
+          },
+          {
+            "id": "ff-lounge",
+            "name": "Family Lounge",
+            "areaSqFt": 420
+          },
+          {
+            "id": "ff-balcony",
+            "name": "Balcony",
+            "areaSqFt": 200
+          }
+        ]
+      },
+      {
+        "id": "SECOND_FLOOR",
+        "label": "Second Floor",
+        "areaSqFt": 1900,
+        "usage": "Residential",
+        "lengthFt": 43,
+        "widthFt": 44,
+        "rooms": [
+          {
+            "id": "sf-bed1",
+            "name": "Bedroom 1",
+            "areaSqFt": 320
+          },
+          {
+            "id": "sf-bed2",
+            "name": "Bedroom 2",
+            "areaSqFt": 280
+          },
+          {
+            "id": "sf-study",
+            "name": "Study Room",
+            "areaSqFt": 240
+          },
+          {
+            "id": "sf-bath",
+            "name": "Bathroom",
+            "areaSqFt": 90
+          },
+          {
+            "id": "sf-living",
+            "name": "Sitting Room",
+            "areaSqFt": 380
+          },
+          {
+            "id": "sf-store",
+            "name": "Store Room",
+            "areaSqFt": 90
+          },
+          {
+            "id": "sf-balcony",
+            "name": "Balcony",
+            "areaSqFt": 200
+          }
+        ]
+      },
+      {
+        "id": "THIRD_FLOOR",
+        "label": "Third Floor",
+        "areaSqFt": 1900,
+        "usage": "Terrace Floor",
+        "lengthFt": 43,
+        "widthFt": 44,
+        "rooms": [
+          {
+            "id": "tf-study",
+            "name": "Study Room",
+            "areaSqFt": 300
+          },
+          {
+            "id": "tf-bed",
+            "name": "Bedroom",
+            "areaSqFt": 300
+          },
+          {
+            "id": "tf-bath",
+            "name": "Bathroom",
+            "areaSqFt": 90
+          },
+          {
+            "id": "tf-terrace",
+            "name": "Open Terrace",
+            "areaSqFt": 800
+          },
+          {
+            "id": "tf-stair",
+            "name": "Staircase Lobby",
+            "areaSqFt": 150
+          },
+          {
+            "id": "tf-store",
+            "name": "Store Room",
+            "areaSqFt": 100
+          }
+        ]
+      }
+    ]
+  }
+]

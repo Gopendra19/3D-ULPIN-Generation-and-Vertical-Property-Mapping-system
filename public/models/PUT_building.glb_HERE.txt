@@ -1,0 +1,14 @@
+Export your Blender file to glTF 2.0 (.glb) and place it here as:
+
+    building.glb
+
+Blender export settings that matter:
+  File > Export > glTF 2.0
+  - Format: glTF Binary (.glb)
+  - Include > Animation: ON, "Export all actions as separate clips" (do NOT merge)
+  - Transform > +Y Up: ON
+  - Geometry > Apply Modifiers: ON
+
+Once building.glb exists at this path, this text file (and the temporary
+wireframe placeholder box you'll see in the 3D viewer) are both ignored
+automatically — the app loads the real model instead.
